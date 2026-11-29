@@ -1,5 +1,7 @@
 # GitDesk
 
+> 本工具使用Claude AI協助製作
+
 簡易 GitHub 管理兼推送工具（Python + pywebview）。
 
 ## 執行
