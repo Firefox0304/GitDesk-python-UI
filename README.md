@@ -4,7 +4,8 @@
 
 ## 執行
 1. 安裝 Python 3 與 Git
-2. ```
+2. 
+```
 pip install -r requirements.txt
 ```
 3. 雙擊 `GitDesk.pyw`（或 `pythonw GitDesk.pyw`）
