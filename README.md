@@ -4,7 +4,7 @@
 
 ## 執行
 1. 安裝 Python 3 與 Git
-2. `pip install -r requirements.txt`
+2. ```pip install -r requirements.txt```
 3. 雙擊 `GitDesk.pyw`（或 `pythonw GitDesk.pyw`）
 
 ## 結構
@@ -20,5 +20,3 @@
 想離線使用：把下列三個檔案放進 `web/vendor/`
 - `xterm.js`、`xterm.css`：npm 套件 `@xterm/xterm@5.5.0` 的 `lib/xterm.js`、`css/xterm.css`
 - `addon-fit.js`：npm 套件 `@xterm/addon-fit@0.10.0` 的 `lib/addon-fit.js`
-
-設定檔：`%APPDATA%\GitDesk\settings.json`（含 Token，請勿上傳）。
